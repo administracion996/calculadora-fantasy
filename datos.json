@@ -5,7 +5,7 @@
                 "nombre": "Raphinha",
                 "equipo": "FC Barcelona",
                 "pos": "DEL",
-                "precio": "192.412.248 €",
+                "precio": "193.184.508 €",
                 "subida": "0 €",
                 "pts": "235"
             },
@@ -13,7 +13,7 @@
                 "nombre": "Mbappé",
                 "equipo": "Real Madrid",
                 "pos": "DEL",
-                "precio": "180.966.212 €",
+                "precio": "180.846.844 €",
                 "subida": "0 €",
                 "pts": "209"
             },
@@ -21,7 +21,7 @@
                 "nombre": "Bellingham",
                 "equipo": "Real Madrid",
                 "pos": "MED",
-                "precio": "174.569.054 €",
+                "precio": "175.663.713 €",
                 "subida": "0 €",
                 "pts": "170"
             },
@@ -29,7 +29,7 @@
                 "nombre": "Arda Güler",
                 "equipo": "Real Madrid",
                 "pos": "MED",
-                "precio": "164.335.762 €",
+                "precio": "165.266.696 €",
                 "subida": "0 €",
                 "pts": "204"
             },
@@ -37,7 +37,7 @@
                 "nombre": "Fermín López",
                 "equipo": "FC Barcelona",
                 "pos": "MED",
-                "precio": "158.403.977 €",
+                "precio": "160.352.770 €",
                 "subida": "0 €",
                 "pts": "147"
             },
@@ -45,7 +45,7 @@
                 "nombre": "Lamine Yamal",
                 "equipo": "FC Barcelona",
                 "pos": "DEL",
-                "precio": "144.716.587 €",
+                "precio": "146.296.772 €",
                 "subida": "0 €",
                 "pts": "200"
             },
@@ -53,7 +53,7 @@
                 "nombre": "Grimaldo",
                 "equipo": "Atlético de Madrid",
                 "pos": "DEF",
-                "precio": "121.331.322 €",
+                "precio": "121.991.942 €",
                 "subida": "0 €",
                 "pts": "146"
             },
@@ -61,7 +61,7 @@
                 "nombre": "Diomande",
                 "equipo": "Real Madrid",
                 "pos": "DEL",
-                "precio": "116.506.647 €",
+                "precio": "115.910.807 €",
                 "subida": "0 €",
                 "pts": "119"
             },
@@ -69,15 +69,15 @@
                 "nombre": "Isco",
                 "equipo": "Real Betis",
                 "pos": "MED",
-                "precio": "107.442.891 €",
+                "precio": "108.174.337 €",
                 "subida": "0 €",
-                "pts": "118"
+                "pts": "120"
             },
             {
                 "nombre": "Zabiri",
                 "equipo": "LaLiga",
                 "pos": "DEL",
-                "precio": "102.405.574 €",
+                "precio": "102.737.646 €",
                 "subida": "0 €",
                 "pts": "122"
             },
@@ -85,7 +85,7 @@
                 "nombre": "Álex Berenguer",
                 "equipo": "Athletic Club",
                 "pos": "DEL",
-                "precio": "95.754.886 €",
+                "precio": "97.126.263 €",
                 "subida": "0 €",
                 "pts": "115"
             },
@@ -93,15 +93,23 @@
                 "nombre": "Álex Baena",
                 "equipo": "Atlético de Madrid",
                 "pos": "MED",
-                "precio": "87.149.680 €",
+                "precio": "85.170.555 €",
                 "subida": "0 €",
                 "pts": "114"
+            },
+            {
+                "nombre": "Nico Williams",
+                "equipo": "Athletic Club",
+                "pos": "DEL",
+                "precio": "85.016.658 €",
+                "subida": "0 €",
+                "pts": "108"
             },
             {
                 "nombre": "Alberto Moleiro",
                 "equipo": "Villarreal CF",
                 "pos": "MED",
-                "precio": "79.424.550 €",
+                "precio": "79.941.400 €",
                 "subida": "0 €",
                 "pts": "116"
             },
@@ -109,7 +117,7 @@
                 "nombre": "Ángel Pérez",
                 "equipo": "LaLiga",
                 "pos": "MED",
-                "precio": "65.889.423 €",
+                "precio": "67.359.601 €",
                 "subida": "0 €",
                 "pts": "112"
             },
@@ -117,7 +125,7 @@
                 "nombre": "Mikautadze",
                 "equipo": "Villarreal CF",
                 "pos": "DEL",
-                "precio": "64.017.921 €",
+                "precio": "65.818.131 €",
                 "subida": "0 €",
                 "pts": "118"
             },
@@ -125,23 +133,15 @@
                 "nombre": "Budimir",
                 "equipo": "CA Osasuna",
                 "pos": "DEL",
-                "precio": "63.229.572 €",
+                "precio": "62.130.407 €",
                 "subida": "0 €",
                 "pts": "112"
-            },
-            {
-                "nombre": "Roberto Fernández",
-                "equipo": "RCD Espanyol",
-                "pos": "DEL",
-                "precio": "58.839.173 €",
-                "subida": "0 €",
-                "pts": "105"
             },
             {
                 "nombre": "Joan García",
                 "equipo": "FC Barcelona",
                 "pos": "POR",
-                "precio": "52.340.598 €",
+                "precio": "52.749.450 €",
                 "subida": "0 €",
                 "pts": "130"
             },
@@ -149,7 +149,7 @@
                 "nombre": "Courtois",
                 "equipo": "Real Madrid",
                 "pos": "POR",
-                "precio": "48.102.365 €",
+                "precio": "48.278.226 €",
                 "subida": "0 €",
                 "pts": "127"
             },
@@ -157,15 +157,15 @@
                 "nombre": "Álvaro Valles",
                 "equipo": "Real Betis",
                 "pos": "POR",
-                "precio": "38.908.214 €",
+                "precio": "38.512.619 €",
                 "subida": "0 €",
-                "pts": "130"
+                "pts": "134"
             },
             {
                 "nombre": "Oblak",
                 "equipo": "Atlético de Madrid",
                 "pos": "POR",
-                "precio": "34.502.370 €",
+                "precio": "34.242.285 €",
                 "subida": "0 €",
                 "pts": "125"
             },
@@ -173,39 +173,39 @@
                 "nombre": "Unai Simón",
                 "equipo": "Athletic Club",
                 "pos": "POR",
-                "precio": "30.989.494 €",
+                "precio": "30.705.982 €",
                 "subida": "0 €",
-                "pts": "125"
+                "pts": "133"
             },
             {
                 "nombre": "Radu",
                 "equipo": "RC Celta",
                 "pos": "POR",
-                "precio": "28.935.131 €",
+                "precio": "28.551.102 €",
                 "subida": "0 €",
                 "pts": "123"
-            },
-            {
-                "nombre": "David Soria",
-                "equipo": "Getafe CF",
-                "pos": "POR",
-                "precio": "16.713.367 €",
-                "subida": "0 €",
-                "pts": "105"
             },
             {
                 "nombre": "Vlachodimos",
                 "equipo": "Sevilla FC",
                 "pos": "POR",
-                "precio": "16.578.174 €",
+                "precio": "16.705.184 €",
                 "subida": "0 €",
                 "pts": "107"
+            },
+            {
+                "nombre": "David Soria",
+                "equipo": "Getafe CF",
+                "pos": "POR",
+                "precio": "16.532.133 €",
+                "subida": "0 €",
+                "pts": "105"
             },
             {
                 "nombre": "Dimitrievski",
                 "equipo": "Valencia CF",
                 "pos": "POR",
-                "precio": "15.973.592 €",
+                "precio": "15.830.059 €",
                 "subida": "0 €",
                 "pts": "110"
             }
